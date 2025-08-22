@@ -1,0 +1,15 @@
+CLI  for a number of task 
+
+1.Create Database via Azure ClI
+2.Create Pooled Database via Azure CLI
+3.Scale Single Database
+4.Scale Pooled Database
+5.Configure Geo-replication for azure single Database
+6.Configure Geo-replication for azure Pooled Database.
+7.Configure Failover Group for Single,pooled and Failover Group.
+8.Backup a Database
+9.Restore a Database
+10.Copy a database to a new Server
+
+
+All these can be done either by Portal or CLI/Powershell
